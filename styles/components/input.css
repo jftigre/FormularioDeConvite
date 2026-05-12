@@ -1,0 +1,83 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  & label {
+    font: var(--weight-semibold) var(--size-body-sm) var(--font-body);
+    color: var(--text-body);
+  }
+
+  & input,
+  & textarea {
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    color: var(--text-heading);
+    font: var(--size-body-md) var(--font-body);
+    transition: border-color 0.2s;
+
+    &::placeholder {
+      color: var(--input-placeholder);
+    }
+
+    &:focus {
+      outline: none;
+      border-color: var(--brand-light);
+    }
+  }
+
+  & textarea {
+    min-height: 10rem;
+    resize: vertical;
+  }
+
+  & .radio-group {
+    display: flex;
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+    height: 3.5rem;
+
+    & button {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: transparent;
+      border: none;
+      color: var(--text-body);
+      font: var(--weight-semibold) var(--size-body-sm) var(--font-body);
+      border-radius: 0.25rem;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      & img {
+        width: 1.5rem;
+        height: 1.5rem;
+        /* Se o seu ícone for um SVG, essa cor azul é a --brand-light */
+        filter: brightness(0) saturate(100%) invert(64%) sepia(85%)
+          decode(3234%) saturate(644%) hue-rotate(182deg) brightness(101%)
+          contrast(101%);
+      }
+
+      &.active {
+        background-color: var(--shape-button);
+        color: var(--text-heading);
+        box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+      }
+
+      &:hover:not(.active) {
+        background-color: var(--shape-hover);
+      }
+    }
+  }
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}

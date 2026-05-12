@@ -1,2 +1,5 @@
 @import url(global.css);
-@import url(aside.css);
+@import url(components/aside.css);
+@import url(components/forms.css);
+@import url(components/sections.css);
+@import url(components/input.css);

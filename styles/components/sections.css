@@ -1,0 +1,35 @@
+.sobre-o-evento {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; 
+
+    & .cabecalho-section {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        border-bottom: 1px solid var(--input-stroke);
+        padding-bottom: 1rem;
+        margin-bottom: 0.5rem;
+
+        & h3 {
+            color: var(--text-heading);
+            letter-spacing: 0.05em;
+        }
+
+        & img {
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+    }
+
+    
+    & .input-group {
+        display: flex;
+        gap: 1rem; 
+        
+        & .input-wrapper {
+            flex: 1; 
+        }
+    }
+}
