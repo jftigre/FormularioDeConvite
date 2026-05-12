@@ -1,29 +1,89 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="./styles/index.css">
 
     <title>Formulário de convite</title>
 </head>
-<body>
 
-    <aside>
-        <div class="aside-container">
-            <header>
-                <img src="assets/logo.svg" alt="logo">
-                <h2>Festivite</h2>
-                <p>Crie um convite digital para o seu evento</p>
-            </header>
-        </div>
-        <img src="assets/background.svg" alt="Background">
-    </aside>
-    
+<body>
+    <div id="app">
+        <main>
+            <div class="main-container">
+                <h2>Crie seu convite</h2>
+            </div>
+
+            <form method="post" enctype="multipart/form-data"">
+                <fieldset class=" sobre-o-evento">
+                <div class="cabecalho-section">
+                    <img src="assets/icons/calender.svg" alt="logo calendario">
+                    <h3>Sobre o evento</h3>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="title">Título</label>
+                    <input id="title" type="text" placeholder="Nome do evento">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <label for="start">Início</label>
+                        <input id="start" type="datetime-local">
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="end">Fim</label>
+                        <input id="end" type="datetime-local">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <label>Tipo</label>
+                        <div class="radio-group">
+                            <button type="button" class="active">
+                                <img src="assets/icons/building-2.svg" alt=""> Presencial
+                            </button>
+                            <button type="button">
+                                <img src="assets/icons/video.svg" alt=""> Online
+                            </button>
+                        </div>
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="local">Local</label>
+                        <input id="local" type="text" placeholder="Link ou endereço">
+                    </div>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="description">Descrição</label>
+                    <textarea id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
+                </div>
+                </fieldset>
+            </form>
+        </main>
+
+        <aside>
+            <div class="aside-container">
+                <header>
+                    <img src="assets/logo.svg" alt="logo">
+                    <h2>Festivite</h2>
+                    <p>Crie um convite digital para o seu evento</p>
+                </header>
+            </div>
+            <img src="assets/background.svg" alt="Background">
+        </aside>
+    </div>
+
 </body>
+
 </html>
